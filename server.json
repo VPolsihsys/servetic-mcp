@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.servetic/crm-mcp",
+  "title": "Servetic Field Service CRM",
+  "description": "Remote MCP server & OpenAPI 3.1 for Servetic CRM — run briefings, sq-ft estimates, schedules, and invoicing from Claude, ChatGPT, Cursor, Antigravity, or n8n.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.servetic.com/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fhdzgucvfuwlgbjkdmlj.supabase.co/functions/v1/servetic-mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer svk_live_YOUR_API_KEY (create in Servetic Settings -> Integrations -> AI & MCP)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
